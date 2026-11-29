@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/20-ecema-app/sw.js', { scope: '/20-ecema-app/' })})}
